@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="800" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B2B63"/>
+      <stop offset=".48" stop-color="#2869AE"/>
+      <stop offset=".76" stop-color="#F3A86C"/>
+      <stop offset="1" stop-color="#F6D3A5"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(0 420 -560 0 1110 490)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1C7" stop-opacity=".95"/>
+      <stop offset=".18" stop-color="#FFB873" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#FFB873" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="far" x1="820" y1="400" x2="820" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#93B9DB"/>
+      <stop offset="1" stop-color="#1D4578"/>
+    </linearGradient>
+    <linearGradient id="middle" x1="860" y1="480" x2="860" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#456F9B"/>
+      <stop offset="1" stop-color="#102B50"/>
+    </linearGradient>
+    <linearGradient id="front" x1="980" y1="500" x2="980" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17375D"/>
+      <stop offset="1" stop-color="#081B36"/>
+    </linearGradient>
+    <linearGradient id="leftShade" x1="0" y1="450" x2="950" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#082B63" stop-opacity=".9"/>
+      <stop offset=".58" stop-color="#0B3268" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#0B3268" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="550" y="0" width="1050" height="900" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="75"/>
+    </filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v900H0z"/>
+  <path fill="url(#sun)" d="M0 0h1600v900H0z"/>
+  <ellipse cx="1110" cy="490" rx="310" ry="180" fill="#FFF2D3" fill-opacity=".52" filter="url(#glow)"/>
+  <path fill="#D1E2EE" fill-opacity=".46" d="m0 492 168-91 132 55 130-105 114 87 126-115 131 107 97-76 103 83 105-126 123 108 115-56 156 72v365H0V492Z"/>
+  <path fill="url(#far)" d="m0 589 168-144 151 93 164-118 117 96 203-201 150 193 142-123 127 129 163-169 215 145v310H0V589Z"/>
+  <path fill="url(#middle)" d="m0 694 188-148 124 78 174-111 140 119 189-213 166 171 145-119 133 122 163-154 178 98v363H0V694Z"/>
+  <path fill="url(#front)" d="m0 759 236-173 160 108 188-108 166 89 296-297 184 234 155-133 215 134v287H0V759Z"/>
+  <path stroke="#FFD8A0" stroke-opacity=".72" stroke-width="4" d="m750 675 296-297 103 131"/>
+  <path stroke="#B6D7F1" stroke-opacity=".35" stroke-width="3" d="m0 759 236-173 160 108 188-108"/>
+  <path fill="url(#leftShade)" d="M0 0h1600v900H0z"/>
+  <circle cx="1047" cy="374" r="10" fill="#FFF2D3" fill-opacity=".92"/>
+  <path stroke="#FFF2D3" stroke-opacity=".62" stroke-width="3" d="M1047 352v-14m0 72v-14m22-22h14m-72 0h14m38-16 10-10m-52 52 10-10m32 0 10 10m-52-52 10 10"/>
+  <path fill="#F4F7FB" fill-opacity=".17" d="M0 0h1600v900H0z"/>
+</svg>
