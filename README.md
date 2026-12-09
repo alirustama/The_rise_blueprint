@@ -170,12 +170,6 @@ For `prisma validate` and the production build, ensure the environment variables
 5. Build with `npm run build` and serve with `npm start`, or use the provider's standard Next.js deployment.
 6. Configure monitoring, database backups, log retention, email delivery, and a content approval process before public launch.
 
-### GitHub Pages static preview
-
-GitHub Pages cannot run this application's Next.js server, API routes, authentication, or database. The repository's Pages workflow publishes a separate, static landing page from `docs/` at <https://alirustama.github.io/The_rise_blueprint/>. Accounts, editorial tools, forms, and database-backed content are not available in that preview. Deploy the full application to a server-capable Next.js host using the production steps above.
-
-Run `npm run pages:build` to build the static Pages artifact locally.
-
 ## Editorial content
 
 The seed posts are explicitly labeled `[DEMO]` and do not claim to be real research, testimonials, or measured outcomes. Replace or delete them before launch. The site does not fabricate popularity numbers; article popularity is derived from recorded visits.
